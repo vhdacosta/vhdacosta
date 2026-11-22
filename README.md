@@ -1,9 +1,11 @@
 <h1 align="center">Hi, I'm Victor Hugo 👋</h1>
 
-<h3 align="center">Operations Analyst · Python & Automation</h3>
+<h3 align="center">Operations Analyst · Python, APIs & Data Automation</h3>
 
 <p align="center">
-  I build automation and data solutions that make financial operations more reliable, efficient, and measurable.
+  I build automation and data solutions for financial operations.
+  Currently deepening my skills in backend development, data engineering,
+  and cloud deployment.
 </p>
 
 <p align="center">
@@ -13,73 +15,97 @@
 
 ## 👨🏽‍💻 About me
 
-- 💼 Operations Analyst in financial services, focused on process automation and data
+- 💼 Operations Analyst in financial services, working with automation, integrations, and data validation
 - 🎓 Production Engineering background
-- 🐍 Building end-to-end automation and data pipelines with Python, SQL and APIs
-- 🚀 Growing toward Software Engineering, Data Engineering and Product Operations
-- 📍 São Paulo, Brazil · 😄 He/Him
+- 🐍 Hands-on experience with Python, SQL, APIs, and operational workflows
+- 🚀 Developing my skills in backend engineering and data engineering
+- 📍 Based in São Paulo, Brazil · He/Him
+
+I enjoy understanding how a process works, identifying what needs to improve,
+and building practical solutions. My background connects business rules,
+operational reliability, and technology.
 
 ## 📦 Projects
 
-- 🎓 **Academic Performance Analysis** — Undergraduate thesis applying statistics, clustering, logistic regression and Random Forest to analyze academic performance in a Production Engineering program and support data-driven decision-making. [View project](https://github.com/vhdacosta/analise_desempenho_curso)
-- 🔹 Python data pipelines for extraction, transformation and automated distribution (coming soon)
-- 🔹 Automation workflows with status control, alerts and reprocessing (coming soon)
-- 🔹 Power BI dashboards for operational and investment analytics (coming soon)
-- 🔹 AI-assisted tools for documentation, data analysis and process support (coming soon)
+### Academic Performance Analysis
 
-## ⚙️ What I build
+Undergraduate thesis applying statistical analysis, clustering, logistic
+regression, and Random Forest to investigate academic performance in a
+Production Engineering program.
 
-- **Operational automation** — Python workflows for data intake, document generation, status tracking and alerts
-- **Data workflows** — ingestion, reconciliation, SQLite/PostgreSQL storage and automated distribution
-- **Process visibility** — Power BI dashboards and operational KPIs
-- **AI-assisted engineering** — using AI agents to support code migrations and technical documentation
-- **Internal tools** — practical solutions that reduce manual work and improve process control
+[View repository](https://github.com/vhdacosta/analise_desempenho_curso)
 
-## 📈 Highlights
+### Logistics Operations API — Planned
 
-- Engineered end-to-end automation pipelines with Python and SQLite
-- Automated registration, document generation and transaction-monitoring workflows with status tracking and alerts
-- Contributed to VBA-to-Python migrations supported by a custom AI agent
-- Recognized as Outstanding Intern for automations that improved efficiency beyond my immediate team
+A simulated logistics platform for multiple stores, covering product
+registration, inventory movements, stock reservations, and order fulfillment.
 
-## 🌱 Currently exploring
+Planned stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, pytest,
+Docker Compose, and GitHub Actions.
 
-Backend development with FastAPI · System design · Data engineering · AI agents & RAG
+Engineering goals:
+- Authentication and company-scoped authorization
+- Relational modeling and database migrations
+- Transactional stock reservations and concurrency control
+- Idempotent order creation
+- Integration tests and reproducible local setup
+- API documentation and documented architecture decisions
 
-## 🛠️ Stack & tools
+### Integration & Reconciliation Client — Planned
 
-<table>
-  <tr>
-    <td width="170"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
-      <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge" alt="VBA" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data & Automation</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
-      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-      <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
-    </td>
-  </tr>
-</table>
+A Python client that will consume the logistics API, synchronize orders,
+and compare external records with an independent internal dataset.
 
+Engineering goals:
+- Authenticated API consumption and pagination
+- Timeouts and controlled retries
+- Data validation and discrepancy reporting
+- Reprocessing without duplicate effects
+- Structured logs and execution summaries
 
+Project status will be updated as implementation progresses.
+Planned features are not presented as completed work.
+
+## ⚙️ Professional experience
+
+My work has included:
+
+- Building end-to-end automation workflows with Python and SQLite
+- Integrating APIs and processing operational data
+- Automating registration, document generation, status tracking, and alerts
+- Validating and reconciling financial data
+- Contributing to VBA-to-Python migrations with AI-assisted development
+- Supporting operational reporting with Power BI
+
+I was recognized as an Outstanding Intern for automations that improved
+efficiency beyond my immediate team.
+
+Professional work is described at a high level.
+Company code, credentials, and internal datasets are not shared here.
+
+## 🛠️ Technologies I work with
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, SQL, VBA |
+| Data processing | Pandas |
+| Data storage | SQLite, PostgreSQL |
+| Reporting | Power BI, Streamlit |
+| Version control | Git, GitHub |
+| Development support | GitHub Copilot, AI-assisted workflows |
+
+## 🌱 Current learning focus
+
+- Backend: FastAPI, authentication, authorization, and API design
+- Databases: SQL, relational modeling, transactions, and query performance
+- Engineering practices: testing, Docker, CI, and observability
+- Cloud: AWS fundamentals and data engineering services
+- Next steps: dbt, PySpark, and applied AI with tool use and evaluation
+
+My portfolio will use synthetic data and progressively document
+implementation choices, failure scenarios, and trade-offs.
 
 ## 📬 Let's connect
 
-- **LinkedIn:** [vhdacosta](https://www.linkedin.com/in/vhdacosta/)
+- LinkedIn: [vhdacosta](https://www.linkedin.com/in/vhdacosta/)
+- Email: [victor.cfernandes91@gmail.com](mailto:victor.cfernandes91@gmail.com)
