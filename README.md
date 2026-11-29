@@ -15,8 +15,8 @@
 
 ## 👨🏽‍💻 About me
 
-- 💼 Operations Analyst in financial services, working with automation, integrations, and data validation
-- 🎓 Production Engineering background
+- 💼 Operations Analyst in financial services, working with fund reconciliation, automation, and data validation
+- 🎓 Industrial Engineering degree (UFSCar)
 - 🐍 Hands-on experience with Python, SQL, APIs, and operational workflows
 - 🚀 Developing my skills in backend engineering and data engineering
 - 📍 Based in São Paulo, Brazil · He/Him
@@ -27,34 +27,28 @@ operational reliability, and technology.
 
 ## 📦 Projects
 
-### Academic Performance Analysis
+### Payments Ledger API — In progress
 
-Undergraduate thesis applying statistical analysis, clustering, logistic
-regression, and Random Forest to investigate academic performance in a
-Production Engineering program.
+A double-entry ledger API that simulates a mini payment processor. It records
+payments, refunds, fees, and settlements using immutable ledger entries.
 
-[View repository](https://github.com/vhdacosta/analise_desempenho_curso)
-
-### Logistics Operations API — Planned
-
-A simulated logistics platform for multiple stores, covering product
-registration, inventory movements, stock reservations, and order fulfillment.
-
-Planned stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, pytest,
-Docker Compose, and GitHub Actions.
+Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, pytest, Docker Compose,
+and GitHub Actions.
 
 Engineering goals:
-- Authentication and company-scoped authorization
-- Relational modeling and database migrations
-- Transactional stock reservations and concurrency control
-- Idempotent order creation
-- Integration tests and reproducible local setup
-- API documentation and documented architecture decisions
+- Double-entry ledger with append-only entries and balances computed from them
+- ACID transactions, row locking, and concurrency tests
+- Idempotent writes using an `Idempotency-Key`
+- Authentication and role-based access control (admin, analyst, read-only)
+- Documented domain rules, state machine, and design decisions
 
-### Integration & Reconciliation Client — Planned
+[View repository](https://github.com/vhdacosta/payments-ledger-api) ·
+[Domain documentation](https://github.com/vhdacosta/payments-ledger-api/blob/master/docs/domain.md)
 
-A Python client that will consume the logistics API, synchronize orders,
-and compare external records with an independent internal dataset.
+### Reconciliation Client — Planned
+
+A Python client that will consume the ledger API's daily export and compare it
+against an independent external dataset, reporting discrepancies.
 
 Engineering goals:
 - Authenticated API consumption and pagination
@@ -63,6 +57,14 @@ Engineering goals:
 - Reprocessing without duplicate effects
 - Structured logs and execution summaries
 
+### Academic Performance Analysis
+
+Undergraduate thesis applying statistical analysis, clustering, logistic
+regression, and Random Forest to investigate academic performance in an
+Industrial Engineering program.
+
+[View repository](https://github.com/vhdacosta/analise_desempenho_curso)
+
 Project status will be updated as implementation progresses.
 Planned features are not presented as completed work.
 
@@ -70,10 +72,11 @@ Planned features are not presented as completed work.
 
 My work has included:
 
+- Reconciling financial positions of investment funds against internal and external records, with Python automation
 - Building end-to-end automation workflows with Python and SQLite
-- Integrating APIs and processing operational data
+- Integrating APIs, including authentication and PDF parsing, and processing operational data
 - Automating registration, document generation, status tracking, and alerts
-- Validating and reconciling financial data
+- Identifying and resolving discrepancies in fund transactions
 - Contributing to VBA-to-Python migrations with AI-assisted development
 - Supporting operational reporting with Power BI
 
@@ -102,7 +105,7 @@ Company code, credentials, and internal datasets are not shared here.
 - Cloud: AWS fundamentals and data engineering services
 - Next steps: dbt, PySpark, and applied AI with tool use and evaluation
 
-My portfolio will use synthetic data and progressively document
+My portfolio uses synthetic data and progressively documents
 implementation choices, failure scenarios, and trade-offs.
 
 ## 📬 Let's connect
