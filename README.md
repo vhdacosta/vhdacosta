@@ -43,7 +43,7 @@ Engineering goals:
 - Documented domain rules, state machine, and design decisions
 
 [View repository](https://github.com/vhdacosta/payments-ledger-api) ·
-[Domain documentation](https://github.com/vhdacosta/payments-ledger-api/blob/master/docs/domain.md)
+[Domain documentation](https://github.com/vhdacosta/payments-ledger-api/blob/main/src/payments_ledger_api/docs/domain.md)
 
 ### Reconciliation Client — Planned
 
