@@ -1,114 +1,47 @@
-<h1 align="center">Hi, I'm Victor Hugo 👋</h1>
+<h1 align="center">victor hugo</h1>
 
-<h3 align="center">Operations Analyst · Python, APIs & Data Automation</h3>
-
-<p align="center">
-  I build automation and data solutions for financial operations.
-  Currently deepening my skills in backend development, data engineering,
-  and cloud deployment.
-</p>
+<p align="center"><code>ops analyst → backend & data engineering</code></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vhdacosta/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:victor.cfernandes91@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 
-## 👨🏽‍💻 About me
+<p align="center"><sub>Learning next: applied AI, big data, data validation, cloud.</sub></p>
 
-- 💼 Operations Analyst in financial services, working with fund reconciliation, automation, and data validation
-- 🎓 Industrial Engineering degree (UFSCar)
-- 🐍 Hands-on experience with Python, SQL, APIs, and operational workflows
-- 🚀 Developing my skills in backend engineering and data engineering
-- 📍 Based in São Paulo, Brazil · He/Him
+## experience
 
-I enjoy understanding how a process works, identifying what needs to improve,
-and building practical solutions. My background connects business rules,
-operational reliability, and technology.
+Responsible for the Python scripts behind a fund operations area: API integrations, reconciliations, VBA migrations, QA and process improvement. I maintain them daily and work with other teams to keep the data accurate.
 
-## 📦 Projects
+🏅 Recognized as Outstanding Intern for automations used beyond my team.
 
-### Payments Ledger API — In progress
+<sub>Company code, credentials and internal data are not shared.</sub>
 
-A double-entry ledger API that simulates a mini payment processor. It records
-payments, refunds, fees, and settlements using immutable ledger entries.
+## projects
 
-Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, pytest, Docker Compose,
-and GitHub Actions.
+### Payments Ledger API ![status](https://img.shields.io/badge/in_progress-F59E0B?style=flat-square)
+Double-entry ledger API with immutable entries, idempotent writes, ACID transactions and role-based access.
 
-Engineering goals:
-- Double-entry ledger with append-only entries and balances computed from them
-- ACID transactions, row locking, and concurrency tests
-- Idempotent writes using an `Idempotency-Key`
-- Authentication and role-based access control (admin, analyst, read-only)
-- Documented domain rules, state machine, and design decisions
+`FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `GitHub Actions`
 
-[View repository](https://github.com/vhdacosta/payments-ledger-api) ·
-[Domain documentation](https://github.com/vhdacosta/payments-ledger-api/blob/main/src/payments_ledger_api/docs/domain.md)
+[Repo](https://github.com/vhdacosta/payments-ledger-api) · [Domain docs](https://github.com/vhdacosta/payments-ledger-api/blob/main/src/payments_ledger_api/docs/domain.md)
 
-### Reconciliation Client — Planned
+### Reconciliation Client ![status](https://img.shields.io/badge/planned-6B7280?style=flat-square)
+Python client that consumes the ledger's daily export, compares it with an external dataset and reports discrepancies.
 
-A Python client that will consume the ledger API's daily export and compare it
-against an independent external dataset, reporting discrepancies.
+`Python` `Retries` `Structured logs`
 
-Engineering goals:
-- Authenticated API consumption and pagination
-- Timeouts and controlled retries
-- Data validation and discrepancy reporting
-- Reprocessing without duplicate effects
-- Structured logs and execution summaries
+### Academic Performance Analysis ![status](https://img.shields.io/badge/done-22C55E?style=flat-square)
+Undergraduate thesis using clustering, logistic regression and Random Forest on Industrial Engineering student data.
 
-### Academic Performance Analysis
+`Python` `Scikit-learn` · [Repo](https://github.com/vhdacosta/analise_desempenho_curso)
 
-Undergraduate thesis applying statistical analysis, clustering, logistic
-regression, and Random Forest to investigate academic performance in an
-Industrial Engineering program.
+<sub>Portfolio projects use synthetic data.</sub>
 
-[View repository](https://github.com/vhdacosta/analise_desempenho_curso)
 
-Project status will be updated as implementation progresses.
-Planned features are not presented as completed work.
-
-## ⚙️ Professional experience
-
-My work has included:
-
-- Reconciling financial positions of investment funds against internal and external records, with Python automation
-- Building end-to-end automation workflows with Python and SQLite
-- Integrating APIs, including authentication and PDF parsing, and processing operational data
-- Automating registration, document generation, status tracking, and alerts
-- Identifying and resolving discrepancies in fund transactions
-- Contributing to VBA-to-Python migrations with AI-assisted development
-- Supporting operational reporting with Power BI
-
-I was recognized as an Outstanding Intern for automations that improved
-efficiency beyond my immediate team.
-
-Professional work is described at a high level.
-Company code, credentials, and internal datasets are not shared here.
-
-## 🛠️ Technologies I work with
-
-| Area | Technologies |
-|---|---|
-| Languages | Python, SQL, VBA |
-| Data processing | Pandas |
-| Data storage | SQLite, PostgreSQL |
-| Reporting | Power BI, Streamlit |
-| Version control | Git, GitHub |
-| Development support | GitHub Copilot, AI-assisted workflows |
-
-## 🌱 Current learning focus
-
-- Backend: FastAPI, authentication, authorization, and API design
-- Databases: SQL, relational modeling, transactions, and query performance
-- Engineering practices: testing, Docker, CI, and observability
-- Cloud: AWS fundamentals and data engineering services
-- Next steps: dbt, PySpark, and applied AI with tool use and evaluation
-
-My portfolio uses synthetic data and progressively documents
-implementation choices, failure scenarios, and trade-offs.
-
-## 📬 Let's connect
-
-- LinkedIn: [vhdacosta](https://www.linkedin.com/in/vhdacosta/)
-- Email: [victor.cfernandes91@gmail.com](mailto:victor.cfernandes91@gmail.com)
